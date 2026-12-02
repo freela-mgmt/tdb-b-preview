@@ -1,0 +1,109 @@
+{
+  "name": "TDB´B",
+  "brand": "TDB´B",
+  "descriptor": "BARBER SHOP",
+  "preview": "Propuesta independiente de sitio web · No es el sitio oficial del negocio",
+  "skip": "Saltar al contenido",
+  "navLabel": "Navegación principal",
+  "nav": [
+    {
+      "text": "El corte",
+      "href": "#el-corte"
+    },
+    {
+      "text": "Ubicación",
+      "href": "#ubicacion"
+    },
+    {
+      "text": "Contacto",
+      "href": "#contacto"
+    }
+  ],
+  "heroKicker": "TDB´B · QUITO",
+  "heroTitle": "TU CORTE.",
+  "heroTitle2": "TU RITMO.",
+  "heroText": "¿Algo distinto o mantener tu estilo? Cuéntanos cómo te gusta llevar el pelo y conversemos sobre tu próxima visita.",
+  "primary": "Consultar por WhatsApp",
+  "phone": "099 296 6615",
+  "phoneE164": "+593992966615",
+  "phoneUrl": "tel:+593992966615",
+  "whatsapp": "https://wa.me/593992966615",
+  "whatsappLabel": "Escríbenos por WhatsApp",
+  "callLabel": "Llamar al local",
+  "maps": "https://www.google.com/maps/search/?api=1&query=TDB&query_place_id=ChIJ2TfSc9-b1ZERrhUQx7En3Ck",
+  "directions": "Ver ubicación exacta",
+  "rating": "5,0",
+  "ratingScale": "/ 5 en Google",
+  "reviewCount": "115 reseñas",
+  "ratingDate": "Consultado el 2 de diciembre de 2026",
+  "photoLabel": "FOTO ILUSTRATIVA · NO ES UN TRABAJO DEL LOCAL",
+  "heroAlt": "Foto ilustrativa de un corte en una barbería. No muestra al negocio ni a sus clientes.",
+  "cutKicker": "TU PRÓXIMA VISITA",
+  "cutTitle": "El estilo empieza",
+  "cutTitle2": "con una conversación.",
+  "cutText": "Dinos qué quieres cambiar, qué quieres conservar y cómo te gusta llevar el pelo. Una referencia puede ser un buen punto de partida.",
+  "steps": [
+    {
+      "title": "Comparte tu idea",
+      "text": "Un corte nuevo o un retoque: cuéntanos lo que buscas."
+    },
+    {
+      "title": "Consulta los detalles",
+      "text": "Pregunta por precio y disponibilidad directamente con el local."
+    }
+  ],
+  "cutNote": "El precio y la hora se acuerdan con la barbería. Esta propuesta de sitio no confirma reservas.",
+  "visitKicker": "ENCUÉNTRANOS EN QUITO",
+  "visitTitle": "Aquí nos",
+  "visitTitle2": "encontramos.",
+  "address": "RGC3+5X",
+  "city": "170147 Quito, Ecuador",
+  "postalCode": "170147",
+  "locality": "Quito",
+  "country": "EC",
+  "locationNote": "Abre Google Maps para ver el punto exacto y cómo llegar.",
+  "hoursTitle": "Horario del local",
+  "hours": [
+    {
+      "day": "Lunes a sábado",
+      "time": "07:00–20:00"
+    },
+    {
+      "day": "Domingo",
+      "time": "10:00–20:00"
+    }
+  ],
+  "schemaHours": [
+    "Mo-Sa 07:00-20:00",
+    "Su 10:00-20:00"
+  ],
+  "hoursNote": "Horario publicado en Google Maps. Confírmalo directamente con el local, especialmente en feriados.",
+  "contactKicker": "HABLEMOS DE TU CORTE",
+  "contactTitle": "¿Listo para",
+  "contactTitle2": "tu próximo corte?",
+  "contactText": "Consulta el precio, la disponibilidad y los detalles por WhatsApp.",
+  "socialLinks": [],
+  "socialTitle": "Más del local",
+  "faqTitle": "Antes de venir",
+  "faqs": [
+    {
+      "q": "¿Cómo consulto por una cita?",
+      "a": "Escríbenos por WhatsApp o llama al 099 296 6615. El local confirma la disponibilidad; este sitio de muestra no registra reservas."
+    },
+    {
+      "q": "¿Cuánto cuesta un corte?",
+      "a": "Pregunta directamente en la barbería según el corte que buscas. No hay una lista de precios confirmada para esta propuesta."
+    },
+    {
+      "q": "¿Cómo encuentro el local?",
+      "a": "Usa el enlace a Google Maps para ver la ubicación exacta en Quito y consultar la ruta."
+    }
+  ],
+  "credit": "Foto ilustrativa: Phillip Flores / Unsplash. No muestra el local, a su equipo ni trabajos de TDB´B.",
+  "license": "https://unsplash.com/license",
+  "previewNote": "Propuesta independiente. La identidad visual y el contenido deben ser aprobados por el negocio antes de un lanzamiento oficial.",
+  "metaTitle": "TDB´B | Barbería en Quito",
+  "metaDescription": "Propuesta de sitio para TDB´B, barbería en Quito. Consulta por WhatsApp al 099 296 6615 y encuentra horarios y ubicación.",
+  "latitude": "-0.1795669",
+  "longitude": "-78.4950371"
+}

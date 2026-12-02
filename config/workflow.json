@@ -1,0 +1,16 @@
+{
+  "tooling": {
+    "storybook": false
+  },
+  "quality": {
+    "tests": false,
+    "lint": false,
+    "lighthouse": true,
+    "coverage": false
+  },
+  "publishing": {
+    "github_owner": "freela-mgmt",
+    "pages_origin": "https://freela-mgmt.github.io",
+    "fallback_to_personal_account": false
+  }
+}

@@ -1,0 +1,42 @@
+# Dependencies and build output
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+storybook-static/
+.turbo/
+*.tsbuildinfo
+next-env.d.ts
+.pnpm-store/
+
+# Environment and secrets
+.env*
+!.env.example
+*serviceAccount*.json
+*-adminsdk-*.json
+
+# Firebase
+.firebase/
+*-debug.log
+
+# Logs
+*.log
+
+# Test output
+playwright-report/
+test-results/
+
+# OS and editor
+.DS_Store
+.idea/
+
+# Agent tool output (ingestion snapshots, scrapes)
+.playwright-cli/
+.firecrawl/
+
+# Local validation artifacts
+validation/*.json
+validation/*.jpg
+validation/*.png

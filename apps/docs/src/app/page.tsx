@@ -1,0 +1,2 @@
+import {getContent,basePath} from '../lib/content';
+export default function Docs(){const c=getContent();return <main className="mx-auto max-w-3xl px-6 py-16"><h1 className="font-display text-5xl">{c.title}</h1><p className="my-6 text-lg">{c.description}</p>{c.sections.map(s=><section className="border-t border-line py-8" key={s.title}><h2 className="text-2xl">{s.title}</h2><p className="mt-4 leading-relaxed">{s.text}</p></section>)}<a className="underline" href={`${basePath}/changelog/`}>Changelog</a></main>;}

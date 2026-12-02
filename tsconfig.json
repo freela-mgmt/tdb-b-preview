@@ -1,0 +1,17 @@
+{
+  "include": [
+    "apps/**/*.ts",
+    "apps/**/*.tsx",
+    "packages/**/*.ts",
+    "packages/**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "**/.next/**",
+    "**/out/**",
+    "**/storybook-static/**"
+  ],
+  "extends": "./packages/config-typescript/base.json"
+}

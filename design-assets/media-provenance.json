@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "id": "hero",
+      "source_ids": [
+        "illustration-source"
+      ],
+      "source_url": "https://unsplash.com/photos/barbers-cutting-hair-in-a-modern-salon-iOdWp__E6AA",
+      "local_path": "/home/bruno/Desktop/projects/site-studio/research/tdb-b/assets/hero-960.webp",
+      "status": "downloaded",
+      "media_type": "image/webp",
+      "description": "Licensedillustration,not TDB´B staff/work/premises",
+      "suggested_use": "hero",
+      "rights_status": "known-permitted",
+      "rights_evidence": "Free Unsplash License stated on source page; license saved in sources/unsplash-license.json.",
+      "variants": [
+        {
+          "file": "apps/web/public/images/hero-480.webp",
+          "download_url": "https://images.unsplash.com/photo-1776850476481-2bccba2e35c7?fm=webp&fit=crop&w=480&q=72",
+          "width": 480,
+          "height": 270,
+          "bytes": 45978,
+          "sha256": "dcc4088c7bce1152ff23f82d38bb352ae5b2eb7658dd3a925926389ece1625ea"
+        },
+        {
+          "file": "apps/web/public/images/hero-960.webp",
+          "download_url": "https://images.unsplash.com/photo-1776850476481-2bccba2e35c7?fm=webp&fit=crop&w=960&q=72",
+          "width": 960,
+          "height": 540,
+          "bytes": 158222,
+          "sha256": "41311551a7ef726614b19cb1c6ae0ebb487d29934b34bc958bdb1071c2a32a34"
+        },
+        {
+          "file": "apps/web/public/images/hero-1440.webp",
+          "download_url": "https://images.unsplash.com/photo-1776850476481-2bccba2e35c7?fm=webp&fit=crop&w=1440&q=72",
+          "width": 1440,
+          "height": 810,
+          "bytes": 332768,
+          "sha256": "6de18a72ddb74caab08abb285f3f4e70de8831fe5d494dcd08290b5a5b5b9f09"
+        }
+      ]
+    },
+    {
+      "id": "outfit",
+      "source_ids": [
+        "outfit-font"
+      ],
+      "local_path": "/home/bruno/Desktop/projects/site-studio/research/tdb-b/assets/outfit.woff2",
+      "status": "downloaded",
+      "media_type": "font/woff2",
+      "rights_status": "known-permitted",
+      "rights_evidence": "SILOFLsavedwithfont,reusedexistinglicensedasset"
+    },
+    {
+      "id": "worksans",
+      "source_ids": [
+        "worksans-font"
+      ],
+      "local_path": "/home/bruno/Desktop/projects/site-studio/research/tdb-b/assets/worksans.woff2",
+      "status": "downloaded",
+      "media_type": "font/woff2",
+      "rights_status": "known-permitted",
+      "rights_evidence": "SILOFLsavedwithfont,reusedexistinglicensedasset"
+    }
+  ]
+}

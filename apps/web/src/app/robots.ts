@@ -1,0 +1,1 @@
+export const dynamic='force-static';import{siteUrl,basePath}from'../lib/content';export default function robots(){return{rules:{userAgent:'*',disallow:'/'},sitemap:`${siteUrl}${basePath}/sitemap.xml`};}

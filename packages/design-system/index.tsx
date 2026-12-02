@@ -1,0 +1,5 @@
+import type{ReactNode,AnchorHTMLAttributes}from'react';
+export function Arrow({className=''}:{className?:string}){return <svg aria-hidden="true" className={className} width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" strokeWidth="1.6"/></svg>}
+export function Action({children,outline=false,...props}:AnchorHTMLAttributes<HTMLAnchorElement>&{children:ReactNode;outline?:boolean}){return <a {...props} className={`pointer-feedback inline-flex min-h-14 items-center justify-between gap-8 border px-6 py-4 text-sm font-bold transition-transform duration-160 ease-craft ${outline?'border-line text-paper':'border-gold bg-gold text-ink'}`}>{children}<Arrow/></a>}
+export function Section({id,children,light=false}:{id?:string;children:ReactNode;light?:boolean}){return <section id={id} className={`scroll-mt-8 px-gutter py-section ${light?'bg-paper text-ink':''}`}>{children}</section>}
+export function Kicker({children,light=false}:{children:ReactNode;light?:boolean}){return <p className={`mb-7 text-xs font-bold tracking-widest ${light?'text-lightMuted':'text-gold'}`}>{children}</p>}

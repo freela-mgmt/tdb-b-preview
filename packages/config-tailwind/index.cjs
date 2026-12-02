@@ -1,0 +1,2 @@
+const tokens = require('../../design-assets/tokens.json');
+module.exports = { theme: { extend: { colors: tokens.colors, fontFamily: tokens.fontFamily, spacing: tokens.spacing, maxWidth: tokens.maxWidth, borderRadius: tokens.borderRadius, transitionDuration: tokens.transitionDuration, lineHeight: tokens.lineHeight, scale: tokens.scale, aspectRatio: tokens.aspectRatio, fontSize: tokens.fontSize, transitionTimingFunction: tokens.transitionTimingFunction, keyframes: tokens.keyframes, animation: tokens.animation } } };

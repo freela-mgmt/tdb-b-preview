@@ -1,0 +1,3 @@
+"use client";
+import{useEffect}from'react';
+export function MotionController(){useEffect(()=>{const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('reveal-pending');observer.unobserve(e.target);}}),{threshold:.15});document.querySelectorAll<HTMLElement>('[data-reveal]').forEach(e=>{if(e.getBoundingClientRect().top>innerHeight){e.classList.add('reveal-pending');observer.observe(e);}});const focus=(e:FocusEvent)=>(e.target as HTMLElement).closest('[data-reveal]')?.classList.remove('reveal-pending');document.addEventListener('focusin',focus);return()=>{observer.disconnect();document.removeEventListener('focusin',focus);};},[]);return null;}

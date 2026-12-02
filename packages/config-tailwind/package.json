@@ -1,0 +1,8 @@
+{
+  "name": "@barber/config-tailwind",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": "./index.cjs",
+  "dependencies": {}
+}

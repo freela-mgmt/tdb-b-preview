@@ -1,0 +1,22 @@
+{
+  "title": "TDB´B — preview documentation",
+  "description": "Independent Spanish Quito barbershop concept.",
+  "sections": [
+    {
+      "title": "Scope and content",
+      "text": "T0Spanishes-ECsinglepage,haircutenquiry,datedGoogleproof,location/hours,phone/WhatsApp/nativeFAQ. No unverifiedbeardmenu,prices,bookingportal,staffbio orguarantees. Mapsname/address/phone/hours and20reviewsreusedsame-day. TDBlocation uses confirmedPlusCode/display andexactMapspoint;JSONLD usesgeocoordinates/city/postcode,doesnotpretendPlusCodeisastreet. Optionalempty sociallisttypedexplicitly,validatedbyZod."
+    },
+    {
+      "title": "Identity and visual direction",
+      "text": "TDBInstagramcandidatehasmatchingdistinctname/city but no phone/address crosslinkconfirmed;omitunverifiedsociallink. PluscodeRGC3+5X andexactMapsIDprovidepreciselocation,no streetinvented. GeneralUIUXOutfit/WorkSansfallback,relatedsalonproductrowverified;proposednavy/limeposter."
+    },
+    {
+      "title": "Motion and architecture",
+      "text": "Emil/ask-emil→actualopportunities→animate/choreograph→review. Herooverlap/onceonlydiscovery,pointerfeedback;functionaldata/keyboardstatic,reducedfadeonly. CSS/observer,noengine. CMSJSON/Zod/port/adapter/factory+ConfigManager,infra.cms.provider=json;theme/designsystem separate. Nextstaticexportweb/docs,freela-mgmt/tdb-b-preview. No backend/Firebase."
+    },
+    {
+      "title": "Media and validation",
+      "text": "LicensedillustrativeUnsplashphoto labeledunrelatedtoactualbusiness;OFLlocalWOFF2fonts. No unknownrightssocialphoto reused. Build/export,browsermobile/desktop,links/keyboard/reducedmotion andnewpreviewLighthouseactive. No ownedsitebaseline. Tests,lint,coverage,Storybookoff. Previewnoindex. Research/receipts/credentialsprivateoutsidepublicrepo."
+    }
+  ]
+}
